@@ -31,15 +31,6 @@ Add your bucket policy to give Permission
 
 ---
 
-### Deployed Template (Importer)
-Deployed template in us-west-2 region to allocate an Elastic IP Address using resources, Reference all available variables from SampleNetworkCrossStack, Create a Mapping function to dynamically choose regions, Create Parameters for requesting user inputs as much as possible, Output the value of the Private IPV4 Address and DNS name of the EC2 instance
-
-[![Deplyed Template](./images/MyTemplate1.png)](images/MyTemplate1.png)
-[![Template CONT](./images/MyTEMPLATE2.png)](images/MyTEMPLATE2.png)
-[![Running Stack of Template](./images/ImportStack.png)](images/ImportStack.png)
-
----
-
 ### CodePipeline
 Create a CodePipeline and add your Source Stage (Github App).
 
