@@ -21,7 +21,11 @@ NOTE. Allow Public Network access into the Bucket
 
 [![Public Network access](./images/access.png)](images/access.png)
 
+Enable Static website Hosting in your bucket
+
 [![Enable Static website Hosting](./images/enabling.png)](images/enabling.png)
+
+Add your bucket policy to give Permission
 
 [![Add your bucket policy](./images/bucketpolicy.png)](images/bucketpolicy.png)
 
