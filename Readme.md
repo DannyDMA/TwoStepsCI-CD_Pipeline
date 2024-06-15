@@ -4,7 +4,11 @@ Read.md
 This repository contains AWS CI/CD PIPELINE Creation steps.
 
 PROJECT 
-[![Project](./images/project.png)](images/project.png)
+2 Stages Code Pipeline Project Objectives
+
+Setup a two stages CI/CD pipeline using CodePipeline to automatically deploy a static website on amazon S3 bucket.
+The website will be a simple HTML webpage displaying your name.
+Source your code from your personal Github account.
 
 ---
 
